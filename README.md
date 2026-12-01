@@ -12,21 +12,39 @@
 </p>
 
 ---
+## Experience
+
+<table>
+  <tr>
+    <td width="28%" valign="top">
+      <b>Invsto</b><br>
+      Backend Engineering Intern<br>
+      <sub>Jan 2026 – Oct 2026 · Remote</sub>
+    </td>
+    <td valign="top">
+      Backend of a live trading platform: database migrations, API security, production debugging and cloud infrastructure.<br><br>
+      <img src="https://skillicons.dev/icons?i=py,fastapi,postgres,redis,rabbitmq,aws,terraform&theme=dark" alt="Python, FastAPI, PostgreSQL, Redis, RabbitMQ, AWS, Terraform">
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
+      <b>Dover Corporation</b><br>
+      AI and Data Science Intern<br>
+      <sub>Jun 2026 – Aug 2026 · Bengaluru</sub>
+    </td>
+    <td valign="top">
+      AI-assisted internal tools on enterprise data, backend reliability and machine learning work.<br><br>
+      <img src="https://skillicons.dev/icons?i=py,flask,react,nodejs,azure,mysql,docker&theme=dark" alt="Python, Flask, React, Node.js, Azure, MySQL, Docker">
+    </td>
+  </tr>
+</table>
 
 ## About
 
 I build and debug production backends and LLM-based applications. My work centers on reliability, security and data systems: Python services, PostgreSQL, job queues and cloud infrastructure, with a growing focus on AI agents and evaluation.
+Open to research roles as well, thanks to my abnormally high CGPA of 9.43.
 
 **Currently:** final year at RVITM, graduating July 2027, and looking for full time backend and AI engineering roles.
-
-## Experience
-
-**Backend Engineering Intern, Invsto** 
-Backend of a live trading platform: database migrations, API security, production debugging and cloud infrastructure.
-
-**AI and Data Science Intern, Dover Corporation** 
-AI-assisted internal tools on enterprise data, backend reliability, and machine learning work.
-
 
 ## Research
 
